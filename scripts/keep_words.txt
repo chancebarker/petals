@@ -1,0 +1,24 @@
+# Real, current words that ENABLE (older) and WordNet both lack. clean_answers.py
+# keeps these as answers. One per line; add or remove freely, then rerun it.
+admin
+adware
+barbacoa
+blogging
+cardio
+edamame
+frack
+fracked
+geoengineering
+goodnight
+inline
+login
+manga
+maxed
+nucleic
+prenup
+retweet
+teletype
+texted
+toolbar
+vape
+vaped

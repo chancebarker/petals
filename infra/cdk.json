@@ -1,0 +1,5 @@
+{
+  "app": "npx tsx bin/petals.ts",
+  "watch": { "include": ["bin/**", "lib/**"] },
+  "context": {}
+}

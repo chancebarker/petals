@@ -1,0 +1,30 @@
+{
+  "name": "petals",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "api": "tsx watch server/local.ts",
+    "serve": "tsx server/local.ts",
+    "build": "tsc --noEmit && vite build",
+    "test": "vitest run",
+    "puzzles": "python3 -I scripts/build_puzzles.py",
+    "invite": "tsx scripts/invite.ts",
+    "test:dynamo": "docker run -d --rm --name petals-dynamo -p 8000:8000 amazon/dynamodb-local >/dev/null && sleep 2; DYNAMO_ENDPOINT=http://localhost:8000 vitest run; s=$?; docker stop petals-dynamo >/dev/null; exit $s",
+    "phone:beta": "npm run build && PETALS_INSECURE_COOKIES=1 PETALS_API=$(aws cloudformation describe-stacks --stack-name petals-api --profile petals-beta --query \"Stacks[0].Outputs[?OutputKey=='ApiUrl'].OutputValue\" --output text) vite preview --host 0.0.0.0 --port 4173 --strictPort"
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.164",
+    "@types/node": "^26.6.6",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.6",
+    "vitest": "^5.1.0"
+  },
+  "dependencies": {
+    "@aws-sdk/client-cognito-identity-provider": "^3.1185.0",
+    "@aws-sdk/client-dynamodb": "^3.1185.0",
+    "@aws-sdk/lib-dynamodb": "^3.1185.0"
+  }
+}

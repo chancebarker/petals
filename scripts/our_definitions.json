@@ -1,0 +1,592 @@
+{
+ "airtime": {
+  "defs": [
+   {
+    "pos": "noun",
+    "def": "time given to something on radio or television"
+   },
+   {
+    "pos": "noun",
+    "def": "time spent off the ground during a jump"
+   }
+  ]
+ },
+ "armload": {
+  "defs": [
+   {
+    "pos": "noun",
+    "def": "as much as your arms can carry"
+   }
+  ]
+ },
+ "baggie": {
+  "defs": [
+   {
+    "pos": "noun",
+    "def": "a small plastic bag"
+   }
+  ]
+ },
+ "batboy": {
+  "defs": [
+   {
+    "pos": "noun",
+    "def": "a boy who looks after a baseball team's bats and equipment"
+   }
+  ]
+ },
+ "boohoo": {
+  "defs": [
+   {
+    "pos": "verb",
+    "def": "to cry loudly"
+   },
+   {
+    "pos": "interjection",
+    "def": "the sound of loud crying, often said to tease"
+   }
+  ]
+ },
+ "callback": {
+  "defs": [
+   {
+    "pos": "noun",
+    "def": "a return phone call"
+   },
+   {
+    "pos": "noun",
+    "def": "an invitation to a second audition or interview"
+   },
+   {
+    "pos": "noun",
+    "def": "a joke that refers back to an earlier one"
+   }
+  ]
+ },
+ "carb": {
+  "defs": [
+   {
+    "pos": "noun",
+    "def": "short for carbohydrate, or a food high in them such as bread"
+   },
+   {
+    "pos": "noun",
+    "def": "short for carburetor"
+   }
+  ]
+ },
+ "cellmate": {
+  "defs": [
+   {
+    "pos": "noun",
+    "def": "someone who shares a prison cell"
+   }
+  ]
+ },
+ "comp": {
+  "defs": [
+   {
+    "pos": "noun",
+    "def": "something given for free, such as a ticket or a meal"
+   },
+   {
+    "pos": "verb",
+    "def": "to give something for free"
+   }
+  ]
+ },
+ "corkboard": {
+  "defs": [
+   {
+    "pos": "noun",
+    "def": "a board made of cork for pinning up notes"
+   }
+  ]
+ },
+ "croc": {
+  "defs": [
+   {
+    "pos": "noun",
+    "def": "short for crocodile"
+   }
+  ]
+ },
+ "defund": {
+  "defs": [
+   {
+    "pos": "verb",
+    "def": "to stop paying for something"
+   }
+  ]
+ },
+ "defunded": {
+  "base": "defund",
+  "note": "a form of defund",
+  "defs": [
+   {
+    "pos": "verb",
+    "def": "to stop paying for something"
+   }
+  ]
+ },
+ "defunding": {
+  "base": "defund",
+  "note": "a form of defund",
+  "defs": [
+   {
+    "pos": "verb",
+    "def": "to stop paying for something"
+   }
+  ]
+ },
+ "didgeridoo": {
+  "defs": [
+   {
+    "pos": "noun",
+    "def": "a long wooden wind instrument first played by Aboriginal Australians"
+   }
+  ]
+ },
+ "doggo": {
+  "defs": [
+   {
+    "pos": "noun",
+    "def": "a dog, said fondly"
+   }
+  ]
+ },
+ "drat": {
+  "defs": [
+   {
+    "pos": "interjection",
+    "def": "a mild word for when something goes wrong"
+   }
+  ]
+ },
+ "enabler": {
+  "defs": [
+   {
+    "pos": "noun",
+    "def": "someone who makes it easy for another person to keep up a bad habit"
+   },
+   {
+    "pos": "noun",
+    "def": "a person or thing that makes something possible"
+   }
+  ]
+ },
+ "eyewear": {
+  "defs": [
+   {
+    "pos": "noun",
+    "def": "glasses, sunglasses, goggles and the like"
+   }
+  ]
+ },
+ "fave": {
+  "defs": [
+   {
+    "pos": "noun",
+    "def": "short for favorite"
+   }
+  ]
+ },
+ "freeform": {
+  "defs": [
+   {
+    "pos": "adjective",
+    "def": "without a set shape or structure"
+   }
+  ]
+ },
+ "gendered": {
+  "defs": [
+   {
+    "pos": "adjective",
+    "def": "relating to or suited to one gender"
+   }
+  ]
+ },
+ "groomer": {
+  "defs": [
+   {
+    "pos": "noun",
+    "def": "someone who washes and trims animals"
+   },
+   {
+    "pos": "noun",
+    "def": "a machine that smooths snow on ski trails"
+   }
+  ]
+ },
+ "haha": {
+  "defs": [
+   {
+    "pos": "interjection",
+    "def": "the sound of laughter"
+   }
+  ]
+ },
+ "hotrod": {
+  "defs": [
+   {
+    "pos": "noun",
+    "def": "an old car rebuilt to go fast"
+   }
+  ]
+ },
+ "iconic": {
+  "defs": [
+   {
+    "pos": "adjective",
+    "def": "widely known and admired as a symbol of something"
+   }
+  ]
+ },
+ "indie": {
+  "defs": [
+   {
+    "pos": "adjective",
+    "def": "made without a big company behind it, as with music, films or games"
+   }
+  ]
+ },
+ "jammer": {
+  "defs": [
+   {
+    "pos": "noun",
+    "def": "a roller derby player who scores points by passing opponents"
+   },
+   {
+    "pos": "noun",
+    "def": "a device that blocks radio signals"
+   }
+  ]
+ },
+ "kart": {
+  "defs": [
+   {
+    "pos": "noun",
+    "def": "a small, low racing car; a go-kart"
+   }
+  ]
+ },
+ "kayaker": {
+  "defs": [
+   {
+    "pos": "noun",
+    "def": "someone who paddles a kayak"
+   }
+  ]
+ },
+ "kneepad": {
+  "defs": [
+   {
+    "pos": "noun",
+    "def": "a pad worn to protect the knee"
+   }
+  ]
+ },
+ "macadamia": {
+  "defs": [
+   {
+    "pos": "noun",
+    "def": "a round, rich nut from an Australian tree, or the tree itself"
+   }
+  ]
+ },
+ "mudroom": {
+  "defs": [
+   {
+    "pos": "noun",
+    "def": "a room by the door for taking off wet or muddy shoes and coats"
+   }
+  ]
+ },
+ "nana": {
+  "defs": [
+   {
+    "pos": "noun",
+    "def": "a grandmother"
+   }
+  ]
+ },
+ "nitro": {
+  "defs": [
+   {
+    "pos": "noun",
+    "def": "short for nitroglycerin, used in explosives and heart medicine"
+   },
+   {
+    "pos": "noun",
+    "def": "a fuel additive that gives race cars extra power"
+   }
+  ]
+ },
+ "noir": {
+  "defs": [
+   {
+    "pos": "noun",
+    "def": "a dark, moody style of crime film or fiction"
+   }
+  ]
+ },
+ "onboard": {
+  "defs": [
+   {
+    "pos": "adjective",
+    "def": "carried on or built into a vehicle or device"
+   },
+   {
+    "pos": "verb",
+    "def": "to help a new employee or customer get started"
+   }
+  ]
+ },
+ "outgun": {
+  "defs": [
+   {
+    "pos": "verb",
+    "def": "to have more weapons or strength than someone else"
+   }
+  ]
+ },
+ "outgunned": {
+  "base": "outgun",
+  "note": "a form of outgun",
+  "defs": [
+   {
+    "pos": "verb",
+    "def": "to have more weapons or strength than someone else"
+   }
+  ]
+ },
+ "pancetta": {
+  "defs": [
+   {
+    "pos": "noun",
+    "def": "Italian bacon that is cured but not smoked"
+   }
+  ]
+ },
+ "pierogi": {
+  "defs": [
+   {
+    "pos": "noun",
+    "def": "a Polish dumpling with a filling such as potato, cheese or meat"
+   }
+  ]
+ },
+ "poppet": {
+  "defs": [
+   {
+    "pos": "noun",
+    "def": "a sweet or dear person, said fondly, mostly in Britain"
+   },
+   {
+    "pos": "noun",
+    "def": "a valve that opens by lifting straight up from its seat"
+   }
+  ]
+ },
+ "preamp": {
+  "defs": [
+   {
+    "pos": "noun",
+    "def": "a device that boosts a weak sound signal before the main amplifier"
+   }
+  ]
+ },
+ "reattach": {
+  "defs": [
+   {
+    "pos": "verb",
+    "def": "to attach again"
+   }
+  ]
+ },
+ "rebar": {
+  "defs": [
+   {
+    "pos": "noun",
+    "def": "steel rods set inside concrete to make it stronger"
+   }
+  ]
+ },
+ "recon": {
+  "defs": [
+   {
+    "pos": "noun",
+    "def": "short for reconnaissance: scouting to gather information"
+   }
+  ]
+ },
+ "refold": {
+  "defs": [
+   {
+    "pos": "verb",
+    "def": "to fold again"
+   }
+  ]
+ },
+ "refried": {
+  "defs": [
+   {
+    "pos": "adjective",
+    "def": "cooked, mashed and fried, as with beans"
+   }
+  ]
+ },
+ "reroll": {
+  "defs": [
+   {
+    "pos": "verb",
+    "def": "to roll again, as with dice"
+   }
+  ]
+ },
+ "rewrap": {
+  "defs": [
+   {
+    "pos": "verb",
+    "def": "to wrap again"
+   }
+  ]
+ },
+ "roadie": {
+  "defs": [
+   {
+    "pos": "noun",
+    "def": "someone who moves and sets up equipment for a touring band"
+   }
+  ]
+ },
+ "themed": {
+  "defs": [
+   {
+    "pos": "adjective",
+    "def": "designed around one subject or idea"
+   }
+  ]
+ },
+ "tiki": {
+  "defs": [
+   {
+    "pos": "noun",
+    "def": "a carved wooden or stone figure from Polynesian cultures"
+   },
+   {
+    "pos": "adjective",
+    "def": "in a style inspired by the Pacific islands, as with bars and torches"
+   }
+  ]
+ },
+ "topper": {
+  "defs": [
+   {
+    "pos": "noun",
+    "def": "something placed on top, such as a cake decoration"
+   },
+   {
+    "pos": "noun",
+    "def": "short for top hat"
+   }
+  ]
+ },
+ "trippy": {
+  "defs": [
+   {
+    "pos": "adjective",
+    "def": "strange and dreamlike"
+   }
+  ]
+ },
+ "tuneup": {
+  "defs": [
+   {
+    "pos": "noun",
+    "def": "a set of small adjustments to make an engine run well"
+   }
+  ]
+ },
+ "turbo": {
+  "defs": [
+   {
+    "pos": "noun",
+    "def": "short for turbocharger, a device that gives an engine more power"
+   }
+  ]
+ },
+ "uncuffed": {
+  "defs": [
+   {
+    "pos": "adjective",
+    "def": "not wearing handcuffs, or set free from them"
+   }
+  ]
+ },
+ "undead": {
+  "defs": [
+   {
+    "pos": "adjective",
+    "def": "dead but still moving about, like a zombie or vampire"
+   }
+  ]
+ },
+ "unglue": {
+  "defs": [
+   {
+    "pos": "verb",
+    "def": "to separate things that were glued together"
+   }
+  ]
+ },
+ "unmet": {
+  "defs": [
+   {
+    "pos": "adjective",
+    "def": "not satisfied or fulfilled, as with a need"
+   }
+  ]
+ },
+ "unpeeled": {
+  "defs": [
+   {
+    "pos": "adjective",
+    "def": "with the skin or peel still on"
+   }
+  ]
+ },
+ "whee": {
+  "defs": [
+   {
+    "pos": "interjection",
+    "def": "a shout of joy or excitement"
+   }
+  ]
+ },
+ "wingman": {
+  "defs": [
+   {
+    "pos": "noun",
+    "def": "a friend who helps someone meet a romantic partner"
+   },
+   {
+    "pos": "noun",
+    "def": "a pilot who flies beside and behind the leader"
+   }
+  ]
+ },
+ "yapper": {
+  "defs": [
+   {
+    "pos": "noun",
+    "def": "a small dog that barks a lot"
+   },
+   {
+    "pos": "noun",
+    "def": "someone who talks too much"
+   }
+  ]
+ }
+}
