@@ -141,3 +141,8 @@ Before the first deploy, put your own account IDs, domain and DNS role in
 3. ~~**API**: `server/api.ts` behind API Gateway + Lambda, `Store` backed by DynamoDB.~~ Live in beta.
 4. **Friends**: invite by email via SES instead of copy-paste links.
 5. **Server-side answers**: stop shipping answers to the browser.
+
+## License
+
+[MIT](LICENSE). The definitions in `public/defs/` come from WordNet, under
+[its own license](public/defs/WORDNET-LICENSE.txt).
